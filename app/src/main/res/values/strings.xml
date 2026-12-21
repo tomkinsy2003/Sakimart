@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">SakiMart</string>
+    <string name="location_default">Saki, Oyo State</string>
+    <string name="demo_banner_title">Demo Prototype • Local Storage</string>
+    <string name="demo_banner_body">Shops, prices, and ratings shown are clearly labelled sample data stored on-device for testing.</string>
+</resources>

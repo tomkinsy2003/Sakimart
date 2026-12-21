@@ -1,0 +1,6 @@
+{
+  "name": "SakiMart",
+  "description": "Local e-commerce marketplace prototype for Saki, Oyo State, Nigeria with product price comparison, shop profiles, cart, checkout, merchant dashboard, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
